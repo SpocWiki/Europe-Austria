@@ -1,9 +1,9 @@
 ---
 dv_is_:
   member_:
-    of: "[[../EU(European_Union)|EU]]"
+    of: "[[../../EU(European_Union)|EU]]"
   same_as:
-    - "[[../../../../WikiData/WD~Austria,40|WD~Austria,40]]"
+    - "[[../../../../../WikiData/WD~Austria,40|WD~Austria,40]]"
     - "[[/_Standards/Earth/Continent/Europe/Europe~Central/Austria|Austria]]"
     - "[[/_public/Earth/Continent/Europe/Europe~Central/Austria.public|Austria.public]]"
     - "[[/_internal/Earth/Continent/Europe/Europe~Central/Austria.internal|Austria.internal]]"
@@ -13,8 +13,8 @@ dv_is_:
     - "[[/_secret/Earth/Continent/Europe/Europe~Central/Austria.secret|Austria.secret]]"
 dv_has_:
   image_for_:
-    flag: "[[./Austria/Flag_of_Austria.svg|Flag_of_Austria.svg|200]]"
-    coat_of_arms: "[[./Austria/Coat_of_arms_of_Austria.svg|Coat_of_arms_of_Austria.svg|150]]"
+    flag: "[[Flag_of_Austria.svg|Flag_of_Austria.svg|200]]"
+    coat_of_arms: "[[Coat_of_arms_of_Austria.svg|Coat_of_arms_of_Austria.svg|150]]"
   name_:
     ab: Австриа
     ace: Austria
@@ -350,7 +350,7 @@ dv_has_:
     zh_tw: 奧地利
     zu: I-Ostriya
   sound_of_:
-    anthem: "[[../../../../../_public/xLarge.public/National-Anthem/Anthem-Austria.mp3|Anthem-Austria.mp3]]"
+    anthem: "[[../../../../../../_public/xLarge.public/National-Anthem/Anthem-Austria.mp3|Anthem-Austria.mp3]]"
   treaties: "[[EU-Treaty_of_Lisbon]]"
   url_for_:
     code_repository: https://github.com/SpocWiki/Europe-Austria
@@ -385,7 +385,7 @@ dv_UNTERM_Chinese_Formal: 奥地利共和国
 dv_UNTERM_French_Formal: la République d'Autriche
 dv_UNTERM_Russian: Австрия
 dv_UNTERM_Russian_Formal: Австрийская Республика
-dv_Region_Name: "[[../../Europe|Europe]]"
+dv_Region_Name: "[[../../../Europe|Europe]]"
 dv_Intermediate_Region_Name: "[[Austria]]"
 dv_Sub-region_Name: "[[Western Europe]]"
 dv_Region: 150
@@ -408,18 +408,18 @@ dv_Developed_:
 dv_ISO3166-1-numeric: 40
 dv_Area-Total: 8273
 dv_Area-Land: 82730
-dv_has_place_continent: "[[../../Europe|Europe]]"
+dv_has_place_continent: "[[../../../Europe|Europe]]"
 dv_VehicleCode: A
-dv_Capital: "[[Austria/Austrias_States/Wien,State/Wien,City|Wien,City]]]"
+dv_Capital: "[[Austrias_States/Wien,State/Wien,City|Wien,City]]]"
 dv_Alcohol-l: 13.2
 dv_Language-Id: 497
-dv_is_a_: "[[../../../Geography/Place/Administrative_Area/Country|Country]]"
+dv_is_a_: "[[../../../../Geography/Place/Administrative_Area/Country|Country]]"
 dv_has_place_longitude: 14.381
 dv_has_place_latitude: 47.712
-dv_is_member_of: "[[../EU(European_Union)|EU]]"
+dv_is_member_of: "[[../../EU(European_Union)|EU]]"
 dv_has_treaties: "[[EU-Treaty_of_Lisbon]]"
 dv_is_same_as:
-  - "[[../../../../WikiData/WD~Austria,40|WD~Austria,40]]"
+  - "[[../../../../../WikiData/WD~Austria,40|WD~Austria,40]]"
   - "[[/_Standards/Earth/Continent/Europe/Europe~Central/Austria|Austria]]"
   - "[[/_public/Earth/Continent/Europe/Europe~Central/Austria.public|Austria.public]]"
   - "[[/_internal/Earth/Continent/Europe/Europe~Central/Austria.internal|Austria.internal]]"
@@ -428,9 +428,9 @@ dv_is_same_as:
   - "[[/_personal/Earth/Continent/Europe/Europe~Central/Austria.personal|Austria.personal]]"
   - "[[/_secret/Earth/Continent/Europe/Europe~Central/Austria.secret|Austria.secret]]"
 dv_has_url_for_code_repository: https://github.com/SpocWiki/Europe-Austria
-dv_has_image_for_flag: "[[./Austria/Flag_of_Austria.svg|Flag_of_Austria.svg|200]]"
-dv_has_image_for_coat_of_arms: "[[./Austria/Coat_of_arms_of_Austria.svg|Coat_of_arms_of_Austria.svg|150]]"
-dv_has_sound_of_anthem: "[[../../../../../_public/xLarge.public/National-Anthem/Anthem-Austria.mp3|Anthem-Austria.mp3]]"
+dv_has_image_for_flag: "[[Flag_of_Austria.svg|Flag_of_Austria.svg|200]]"
+dv_has_image_for_coat_of_arms: "[[Coat_of_arms_of_Austria.svg|Coat_of_arms_of_Austria.svg|150]]"
+dv_has_sound_of_anthem: "[[../../../../../../_public/xLarge.public/National-Anthem/Anthem-Austria.mp3|Anthem-Austria.mp3]]"
 dv_developed_developing_countries: Developed
 aliases:
   - Aastriek
@@ -1024,7 +1024,7 @@ is_a = `=this.dv_is_a_`
 
 > [!info] This Article is only a Stub. 
 For more Details, check out [this Git-Repository](https://github.com/SpocWiki/Europe-Austria)
-into a Subfolder named `Austria`, so that this Link into the Sub-Repository works: [[Austria/ReadMe|ReadMe]] 
+into a Subfolder named `Austria`, so that this Link into the Sub-Repository works: [[ReadMe|ReadMe]] 
 
 has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
@@ -1038,15 +1038,15 @@ with numbers as of 2023-06
 
 | State                                                       |  Pop / k | Area / km² |  GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                           |
 | ----------------------------------------------------------- | -------: | ---------: | ------: | -------: | ----- | ------------------------------------------------------------ |
-| [[Austria/Austrias_States/Wien,State\|Vienna]]              |    1.867 |      0.415 | 110.992 |     56.6 | 0.948 | Capital city; cultural and political center                  |
-| [[Austria/Austrias_States/Niederösterreich\|Lower Austria]] | 1665.753 |     19.178 |  71.757 |     41.9 | 0.893 | Largest state by area; diverse economy                       |
-| [[Austria/Austrias_States/Oberösterreich\|Upper Austria]]   |    1.465 |     11.982 |  76.780 |     50.7 | 0.917 | Industrial hub; strong manufacturing sector                  |
-| [[Austria/Austrias_States/Steiermark\|Styria]]              |    1.237 |     16.401 |  56.152 |     44.6 | 0.923 | Known for green technology and innovation                    |
-| [[Austria/Austrias_States/Tirol\|Tyrol]]                    |      746 |     12.648 |  39.328 |     51.2 | 0.938 | Alpine region; tourism and winter sports                     |
-| [[Austria/Austrias_States/Kärnten\|Carinthia]]              |  561.077 |      9.536 |  24.755 |     43.6 | 0.913 | Lakes and mountains; tourism industry                        |
-| [[Austria/Austrias_States/Salzburg,State\|Salzburg]]        |      549 |      7.154 |  33.330 |     58.9 | 0.945 | Birthplace of Mozart; UNESCO World Heritage Site             |
-| [[Austria/Austrias_States/Vorarlberg\|Vorarlberg]]          |      388 |      2.601 |  23.588 |     58.3 | 0.917 | Westernmost state; strong textile and electronics industries |
-| [[Austria/Austrias_States/Burgenland\|Burgenland]]          |      291 |      3.965 |  10.454 |     34.9 | 0.890 | Wine production; renewable energy initiatives                |
+| [[Austrias_States/Wien,State/|Vienna]]              |    1.867 |      0.415 | 110.992 |     56.6 | 0.948 | Capital city; cultural and political center                  |
+| [[Austrias_States/Niederösterreich/|Lower Austria]] | 1665.753 |     19.178 |  71.757 |     41.9 | 0.893 | Largest state by area; diverse economy                       |
+| [[Austrias_States/Oberösterreich/|Upper Austria]]   |    1.465 |     11.982 |  76.780 |     50.7 | 0.917 | Industrial hub; strong manufacturing sector                  |
+| [[Austrias_States/Steiermark/|Styria]]              |    1.237 |     16.401 |  56.152 |     44.6 | 0.923 | Known for green technology and innovation                    |
+| [[Austrias_States/Tirol/|Tyrol]]                    |      746 |     12.648 |  39.328 |     51.2 | 0.938 | Alpine region; tourism and winter sports                     |
+| [[Austrias_States/Kärnten/|Carinthia]]              |  561.077 |      9.536 |  24.755 |     43.6 | 0.913 | Lakes and mountains; tourism industry                        |
+| [[Austrias_States/Salzburg,State/|Salzburg]]        |      549 |      7.154 |  33.330 |     58.9 | 0.945 | Birthplace of Mozart; UNESCO World Heritage Site             |
+| [[Austrias_States/Vorarlberg/|Vorarlberg]]          |      388 |      2.601 |  23.588 |     58.3 | 0.917 | Westernmost state; strong textile and electronics industries |
+| [[Austrias_States/Burgenland/|Burgenland]]          |      291 |      3.965 |  10.454 |     34.9 | 0.890 | Wine production; renewable energy initiatives                |
 
 
 ### #has_/image_for_/flag 
@@ -1060,11 +1060,11 @@ Major Cities with Population in 1000s as of @2020
 
 | City                                                                                        | Federal State                                    | Pop/k | Notable Attributes                                                        |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----: | ------------------------------------------------------------------------- |
-| [[Austria/Austrias_States/Wien,State/Wien,City\|Vienna]]                                              | [[Austria/Austrias_States/Wien,State\|Vienna,State]]       | 1900 | National capital, political, economic, and cultural hub                   |
-| [[Austria/Austrias_States/Steiermark/counties~SM/Graz\|Graz]]                                                | [[Austria/Austrias_States/Steiermark\|Styria]]             |  330 | Second largest city, academic and economic center                         |
-| [[Austria/Austrias_States/Oberösterreich/counties~OÖ/Linz,District/cities~Linz/Linz,City\|Linz,City]] | [[Austria/Austrias_States/Oberösterreich\|Upper Austria]]  |  210 | Industrial, technological, and innovation center                          |
-| [[Austria/Austrias_States/Salzburg,State/counties~Salzburg/Salzburg,City\|Salzburg]]                               | [[Austria/Austrias_States/Salzburg,State\|Salzburg,State]] |  155 | Internationally renowned for cultural heritage and tourism                |
-| [[Austria/Austrias_States/Tirol/counties~Tirol/Innsbruck\|Innsbruck]]                                           | [[Austria/Austrias_States/Tirol\|Tyrol]]                   |  130 | Key center for winter sports and tourism with significant economic impact |
+| [[Austrias_States/Wien,State/Wien,City/|Vienna]]                                              | [[Austrias_States/Wien,State/|Vienna,State]]       | 1900 | National capital, political, economic, and cultural hub                   |
+| [[Austrias_States/Steiermark/counties~SM/Graz/|Graz]]                                                | [[Austrias_States/Steiermark/|Styria]]             |  330 | Second largest city, academic and economic center                         |
+| [[Austrias_States/Oberösterreich/counties~OÖ/Linz,District/cities~Linz/Linz,City/|Linz,City]] | [[Austrias_States/Oberösterreich/|Upper Austria]]  |  210 | Industrial, technological, and innovation center                          |
+| [[Austrias_States/Salzburg,State/counties~Salzburg/Salzburg,City/|Salzburg]]                               | [[Austrias_States/Salzburg,State/|Salzburg,State]] |  155 | Internationally renowned for cultural heritage and tourism                |
+| [[Austrias_States/Tirol/counties~Tirol/Innsbruck/|Innsbruck]]                                           | [[Austrias_States/Tirol/|Tyrol]]                   |  130 | Key center for winter sports and tourism with significant economic impact |
 
 
 ## #has_/map  
@@ -1085,7 +1085,7 @@ defaultZoom: 6
 
 ```leaflet
 id: Austria_Topological
-image: [[../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
+image: [[../../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
 bounds:
   - [-90, -180]
   - [90, 180]
@@ -1133,12 +1133,12 @@ value: dv.current().hist_area_km2
 ## #has_/text_of_/abstract  
 
 > **Austria**, formally the Republic of Austria, 
-> is a landlocked country in [[../Europe~Central|Central Europe]], lying in the Eastern Alps. 
+> is a landlocked country in [[../../Europe~Central|Central Europe]], lying in the Eastern Alps. 
 > It is a federation of nine federal states, one of which is the capital, 
 > Vienna, the most populous city and federal state. 
 > 
 > Austria is bordered by [[Germany]] to the northwest, the [[Czech_Republic|Czech Republic]] to the north, 
-> [[Slovakia]] to the northeast, [[../Europe~East/Hungary|Hungary]] to the east, [[Slovenia]] and [[../Europe~South/Italy|Italy]] to the south, 
+> [[Slovakia]] to the northeast, [[../../Europe~East/Hungary|Hungary]] to the east, [[Slovenia]] and [[../../Europe~South/Italy|Italy]] to the south, 
 > and [[Switzerland]] and [[Liechtenstein]] to the west. 
 > 
 > The country occupies an area of 83,879 km2 (32,386 sq mi) 
@@ -1163,7 +1163,7 @@ value: dv.current().hist_area_km2
 > Austria was its part with the name Cisleithania.
 >
 > After the assassination of Archduke Franz Ferdinand in 1914, 
-> Emperor Franz Joseph declared war on Serbia, which ultimately escalated into [[../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1914-World_War_I|World War I]]. 
+> Emperor Franz Joseph declared war on Serbia, which ultimately escalated into [[../../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1914-World_War_I|World War I]]. 
 > 
 > The empire's defeat and subsequent collapse 
 > led to the proclamation of the Republic of German-Austria in 1918 
@@ -1173,8 +1173,8 @@ value: dv.current().hist_area_km2
 > culminated in the formation of an Austrofascist dictatorship 
 > under Engelbert Dollfuss in 1934. 
 > 
-> A year before the outbreak of [[../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1939-World_War_II|World War II]], Austria was annexed into [[../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1933-Nazi_Germany+1945|Nazi Germany]] 
-> by [[../../../../Society/Politics/Government/Leader/Modern_Leaders/Hitler,Adolf|Adolf Hitler]], and it became a sub-national division. 
+> A year before the outbreak of [[../../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1939-World_War_II|World War II]], Austria was annexed into [[../../../../../Time-Ages/geo~Eons/Eon-0539~Phanerozoic/Era-0066~Cenozoic/Period-0003~Quaternary/Epoch-000_001~Anthropocene/Modern_History/CE_1900/1933-Nazi_Germany+1945|Nazi Germany]] 
+> by [[../../../../../Society/Politics/Government/Leader/Modern_Leaders/Hitler,Adolf|Adolf Hitler]], and it became a sub-national division. 
 > 
 > After its liberation in 1945 and a decade of Allied occupation, 
 > the country regained its sovereignty and declared its perpetual neutrality in 1955.
